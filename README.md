@@ -1,6 +1,9 @@
 # BuddyScript
 
-It is a **React SPA on a Laravel API** (MySQL), converted from the provided design (Login, Register, Feed).
+This is a **React SPA on a Laravel API** (MySQL), converted from the provided design (Login, Register, Feed).
+
+- **Live Project URL:** https://jahid-hasan.space/buddyscript
+- **Screen Recording:** https://screenrec.com/share/rsNMDTCw26
 
 - **Backend:** Laravel 13, MySQL, session-based auth (same-origin SPA + CSRF cookie)
 - **Frontend:** React 19 + React Router + **Zustand**, bundled with Vite (`resources/js/`)
@@ -27,4 +30,4 @@ npm run build
 php artisan serve
 ```
 
-Then open the app, register an account, and you'll land on the feed.
+Please open the app, register an account, and you will be able to land on the feed.
