@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuthStore } from '../store/authStore';
 
@@ -20,7 +21,7 @@ export default function Header() {
             				<div className="container _custom_container">
             					<div className="_logo_wrap">
             						<Link className="navbar-brand" to="#">
-            							<img src="/assets/images/logo.svg" alt="Image" className="_nav_logo" />
+            							<img src={asset('/assets/images/logo.svg')} alt="Image" className="_nav_logo" />
             						</Link>
             					</div>
             					<button className="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span className="navbar-toggler-icon"></span>
@@ -95,7 +96,7 @@ export default function Header() {
             											<div className="_notifications_all">
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -111,7 +112,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -131,7 +132,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -147,7 +148,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -167,7 +168,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -183,7 +184,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -203,7 +204,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -219,7 +220,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -239,7 +240,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -255,7 +256,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -275,7 +276,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -291,7 +292,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -311,7 +312,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -327,7 +328,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -347,7 +348,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -363,7 +364,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -383,7 +384,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/friend-req.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/friend-req.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -399,7 +400,7 @@ export default function Header() {
             												</div>
             												<div className="_notification_box">
             													<div className="_notification_image">
-            														<img src="/assets/images/profile-1.png" alt="Image" className="_notify_img" />
+            														<img src={asset('/assets/images/profile-1.png')} alt="Image" className="_notify_img" />
             													</div>
             													<div className="_notification_txt">
             														<p className="_notification_para">
@@ -432,7 +433,7 @@ export default function Header() {
             						</ul>
             						<div className="_header_nav_profile">
             							<div className="_header_nav_profile_image">
-            								<img src="/assets/images/profile.png" alt="Image" className="_nav_profile_img" />
+            								<img src={asset('/assets/images/profile.png')} alt="Image" className="_nav_profile_img" />
             							</div>
             							<div className="_header_nav_dropdown">
             								<p className="_header_nav_para">{user?.name}</p>
@@ -446,7 +447,7 @@ export default function Header() {
             							<div id="_prfoile_drop" className="_nav_profile_dropdown _profile_dropdown" style={{ display: profileOpen ? 'block' : 'none' }}>
             								<div className="_nav_profile_dropdown_info">
             									<div className="_nav_profile_dropdown_image">
-            										<img src="/assets/images/profile.png" alt="Image" className="_nav_drop_img" />
+            										<img src={asset('/assets/images/profile.png')} alt="Image" className="_nav_drop_img" />
             									</div>
             									<div className="_nav_profile_dropdown_info_txt">
             										<h4 className="_nav_dropdown_title">{user?.name}</h4>

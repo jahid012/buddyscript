@@ -1,6 +1,7 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 
-const FALLBACK = '/assets/images/comment_img.png';
+const FALLBACK = asset('/assets/images/comment_img.png');
 
 export default function CommentForm({ avatar, value, onChange, onSubmit, placeholder = 'Write a comment', disabled = false }) {
     const handleKeyDown = (e) => {

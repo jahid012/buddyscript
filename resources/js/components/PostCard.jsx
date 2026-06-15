@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 import api from '../lib/axios';
 import { useFeedStore } from '../store/feedStore';
@@ -9,7 +10,7 @@ import Comment from './Comment';
 import CommentForm from './CommentForm';
 import LikersModal from './LikersModal';
 
-const AVATAR = '/assets/images/post_img.png';
+const AVATAR = asset('/assets/images/post_img.png');
 
 export default function PostCard({ post }) {
     const me = useAuthStore((s) => s.user);

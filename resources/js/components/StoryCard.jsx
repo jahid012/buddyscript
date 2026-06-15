@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 
 export default function StoryCard({ name, image, colClass = 'col-xl-3 col-lg-3 col-md-4 col-sm-4' }) {
     return (
@@ -10,7 +11,7 @@ export default function StoryCard({ name, image, colClass = 'col-xl-3 col-lg-3 c
                         <p className="_feed_inner_pulic_story_para">{name}</p>
                     </div>
                     <div className="_feed_inner_public_mini">
-                        <img src="/assets/images/mini_pic.png" alt="Image" className="_public_mini_img" />
+                        <img src={asset('/assets/images/mini_pic.png')} alt="Image" className="_public_mini_img" />
                     </div>
                 </div>
             </div>

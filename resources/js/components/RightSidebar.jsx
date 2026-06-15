@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 
 export default function RightSidebar() {
@@ -19,7 +20,7 @@ export default function RightSidebar() {
             											<div className="_right_inner_area_info_box">
             												<div className="_right_inner_area_info_box_image">
             													<Link to="#">
-            														<img src="/assets/images/Avatar.png" alt="Image" className="_ppl_img" />
+            														<img src={asset('/assets/images/Avatar.png')} alt="Image" className="_ppl_img" />
             													</Link>
             												</div>
             												<div className="_right_inner_area_info_box_txt">
@@ -60,7 +61,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people1.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people1.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -77,7 +78,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people2.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people2.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -97,7 +98,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people3.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people3.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -117,7 +118,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people1.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people1.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -134,7 +135,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people2.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people2.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -154,7 +155,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people3.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people3.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -174,7 +175,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people3.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people3.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">
@@ -194,7 +195,7 @@ export default function RightSidebar() {
             											<div className="_feed_right_inner_area_card_ppl_box">
             												<div className="_feed_right_inner_area_card_ppl_image">
             													<Link to="#">
-            														<img src="/assets/images/people1.png" alt="" className="_box_ppl_img" />
+            														<img src={asset('/assets/images/people1.png')} alt="" className="_box_ppl_img" />
             													</Link>
             												</div>
             												<div className="_feed_right_inner_area_card_ppl_txt">

@@ -1,0 +1,11 @@
+# Forward all requests into Laravel's public/ folder so the app can be served
+# from this project root (e.g. https://your-domain/buddyscript/) without
+# exposing /public in the URL. The front controller in public/.htaccess
+# takes over from there.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Rewrite into public/ unless the path is already there (negative lookahead
+    # keeps this from looping into public/public/... on Apache's re-processing).
+    RewriteRule ^(?!public/)(.*)$ public/$1 [L]
+</IfModule>

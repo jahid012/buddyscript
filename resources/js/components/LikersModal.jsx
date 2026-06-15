@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
+import { asset } from '../lib/asset';
 import api from '../lib/axios';
 
-const FALLBACK_AVATAR = '/assets/images/comment_img.png';
+const FALLBACK_AVATAR = asset('/assets/images/comment_img.png');
 
 export default function LikersModal({ endpoint, onClose }) {
     const [users, setUsers] = useState([]);

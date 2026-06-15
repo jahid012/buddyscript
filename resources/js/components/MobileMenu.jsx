@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 
 export default function MobileMenu() {
@@ -13,7 +14,7 @@ export default function MobileMenu() {
             									<div className="_header_mobile_menu_top_inner">
             										<div className="_header_mobile_menu_logo">
             											<Link to="#" clas="_mobile_logo_link">
-            												<img src="/assets/images/logo.svg" alt="Image" className="_nav_logo" />
+            												<img src={asset('/assets/images/logo.svg')} alt="Image" className="_nav_logo" />
             											</Link>
             										</div>
             										<div className="_header_mobile_menu_right">

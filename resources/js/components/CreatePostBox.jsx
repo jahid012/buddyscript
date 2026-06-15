@@ -1,8 +1,9 @@
 import React, { useRef, useState } from 'react';
+import { asset } from '../lib/asset';
 import { useAuthStore } from '../store/authStore';
 import { useFeedStore } from '../store/feedStore';
 
-const AVATAR = '/assets/images/txt_img.png';
+const AVATAR = asset('/assets/images/txt_img.png');
 
 export default function CreatePostBox() {
     const me = useAuthStore((s) => s.user);

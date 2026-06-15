@@ -1,12 +1,13 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 import StoryCard from './StoryCard';
 
 
 const STORIES = [
-    { name: 'Ryan Roslansky', image: '/assets/images/card_ppl2.png', colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4' },
-    { name: 'Ryan Roslansky', image: '/assets/images/card_ppl3.png', colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4 _custom_mobile_none' },
-    { name: 'Ryan Roslansky', image: '/assets/images/card_ppl4.png', colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4 _custom_none' },
+    { name: 'Ryan Roslansky', image: asset('/assets/images/card_ppl2.png'), colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4' },
+    { name: 'Ryan Roslansky', image: asset('/assets/images/card_ppl3.png'), colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4 _custom_mobile_none' },
+    { name: 'Ryan Roslansky', image: asset('/assets/images/card_ppl4.png'), colClass: 'col-xl-3 col-lg-3 col-md-4 col-sm-4 _custom_none' },
 ];
 
 export default function Stories() {
@@ -24,7 +25,7 @@ export default function Stories() {
                     <div className="col-xl-3 col-lg-3 col-md-4 col-sm-4 col">
                         <div className="_feed_inner_profile_story _b_radious6 ">
                             <div className="_feed_inner_profile_story_image">
-                                <img src="/assets/images/card_ppl1.png" alt="Image" className="_profile_story_img" />
+                                <img src={asset('/assets/images/card_ppl1.png')} alt="Image" className="_profile_story_img" />
                                 <div className="_feed_inner_story_txt">
                                     <div className="_feed_inner_story_btn">
                                         <button className="_feed_inner_story_btn_link">
@@ -50,7 +51,7 @@ export default function Stories() {
                         <li className="_feed_inner_ppl_card_area_item">
                             <Link to="#" className="_feed_inner_ppl_card_area_link">
                                 <div className="_feed_inner_ppl_card_area_story">
-                                    <img src="/assets/images/mobile_story_img.png" alt="Image" className="_card_story_img" />
+                                    <img src={asset('/assets/images/mobile_story_img.png')} alt="Image" className="_card_story_img" />
                                     <div className="_feed_inner_ppl_btn">
                                         <button className="_feed_inner_ppl_btn_link" type="button">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
@@ -65,7 +66,7 @@ export default function Stories() {
                         <li className="_feed_inner_ppl_card_area_item">
                             <Link to="#" className="_feed_inner_ppl_card_area_link">
                                 <div className="_feed_inner_ppl_card_area_story_active">
-                                    <img src="/assets/images/mobile_story_img1.png" alt="Image" className="_card_story_img1" />
+                                    <img src={asset('/assets/images/mobile_story_img1.png')} alt="Image" className="_card_story_img1" />
                                 </div>
                                 <p className="_feed_inner_ppl_card_area_txt">Ryan...</p>
                             </Link>
@@ -73,7 +74,7 @@ export default function Stories() {
                         <li className="_feed_inner_ppl_card_area_item">
                             <Link to="#" className="_feed_inner_ppl_card_area_link">
                                 <div className="_feed_inner_ppl_card_area_story_inactive">
-                                    <img src="/assets/images/mobile_story_img2.png" alt="Image" className="_card_story_img1" />
+                                    <img src={asset('/assets/images/mobile_story_img2.png')} alt="Image" className="_card_story_img1" />
                                 </div>
                                 <p className="_feed_inner_ppl_card_area_txt">Ryan...</p>
                             </Link>
@@ -81,7 +82,7 @@ export default function Stories() {
                         <li className="_feed_inner_ppl_card_area_item">
                             <Link to="#" className="_feed_inner_ppl_card_area_link">
                                 <div className="_feed_inner_ppl_card_area_story_active">
-                                    <img src="/assets/images/mobile_story_img1.png" alt="Image" className="_card_story_img1" />
+                                    <img src={asset('/assets/images/mobile_story_img1.png')} alt="Image" className="_card_story_img1" />
                                 </div>
                                 <p className="_feed_inner_ppl_card_area_txt">Ryan...</p>
                             </Link>
@@ -89,7 +90,7 @@ export default function Stories() {
                         <li className="_feed_inner_ppl_card_area_item">
                             <Link to="#" className="_feed_inner_ppl_card_area_link">
                                 <div className="_feed_inner_ppl_card_area_story_inactive">
-                                    <img src="/assets/images/mobile_story_img2.png" alt="Image" className="_card_story_img1" />
+                                    <img src={asset('/assets/images/mobile_story_img2.png')} alt="Image" className="_card_story_img1" />
                                 </div>
                                 <p className="_feed_inner_ppl_card_area_txt">Ryan...</p>
                             </Link>

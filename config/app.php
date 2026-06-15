@@ -56,6 +56,20 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Asset URL
+    |--------------------------------------------------------------------------
+    |
+    | This URL is prepended by the asset() helper (and the @vite directive)
+    | when generating URLs for static assets. Set it when the app is served
+    | from a subdirectory so assets resolve correctly regardless of the
+    | request's detected base path.
+    |
+    */
+
+    'asset_url' => env('ASSET_URL'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application Timezone
     |--------------------------------------------------------------------------
     |

@@ -1,4 +1,5 @@
 import React from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 
 export default function LeftSidebar() {
@@ -70,7 +71,7 @@ export default function LeftSidebar() {
             											<div className="_left_inner_area_suggest_info_box">
             												<div className="_left_inner_area_suggest_info_image">
             													<Link to="#">
-            														<img src="/assets/images/people1.png" alt="Image" className="_info_img" />
+            														<img src={asset('/assets/images/people1.png')} alt="Image" className="_info_img" />
             													</Link>
             												</div>
             												<div className="_left_inner_area_suggest_info_txt">
@@ -87,7 +88,7 @@ export default function LeftSidebar() {
             											<div className="_left_inner_area_suggest_info_box">
             												<div className="_left_inner_area_suggest_info_image">
             													<Link to="#">
-            														<img src="/assets/images/people2.png" alt="Image" className="_info_img1" />
+            														<img src={asset('/assets/images/people2.png')} alt="Image" className="_info_img1" />
             													</Link>
             												</div>
             												<div className="_left_inner_area_suggest_info_txt">
@@ -104,7 +105,7 @@ export default function LeftSidebar() {
             											<div className="_left_inner_area_suggest_info_box">
             												<div className="_left_inner_area_suggest_info_image">
             													<Link to="#">
-            														<img src="/assets/images/people3.png" alt="Image" className="_info_img1" />
+            														<img src={asset('/assets/images/people3.png')} alt="Image" className="_info_img1" />
             													</Link>
             												</div>
             												<div className="_left_inner_area_suggest_info_txt">
@@ -130,7 +131,7 @@ export default function LeftSidebar() {
             										<Link className="_left_inner_event_card_link" to="#">
             											<div className="_left_inner_event_card">
             												<div className="_left_inner_event_card_iamge">
-            													<img src="/assets/images/feed_event1.png" alt="Image" className="_card_img" />
+            													<img src={asset('/assets/images/feed_event1.png')} alt="Image" className="_card_img" />
             												</div>
             												<div className="_left_inner_event_card_content">
             													<div className="_left_inner_card_date">
@@ -150,7 +151,7 @@ export default function LeftSidebar() {
             										<Link className="_left_inner_event_card_link" to="#">
             											<div className="_left_inner_event_card">
             												<div className="_left_inner_event_card_iamge">
-            													<img src="/assets/images/feed_event1.png" alt="Image" className="_card_img" />
+            													<img src={asset('/assets/images/feed_event1.png')} alt="Image" className="_card_img" />
             												</div>
             												<div className="_left_inner_event_card_content">
             													<div className="_left_inner_card_date">

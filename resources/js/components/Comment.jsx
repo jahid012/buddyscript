@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { asset } from '../lib/asset';
 import { Link } from 'react-router-dom';
 import api from '../lib/axios';
 import { useLike } from '../lib/useLike';
@@ -7,7 +8,7 @@ import { LikeIcon } from './icons';
 import CommentForm from './CommentForm';
 import LikersModal from './LikersModal';
 
-const AVATAR = '/assets/images/txt_img.png';
+const AVATAR = asset('/assets/images/txt_img.png');
 
 export default function Comment({ comment, postId, currentUser, onCountChange, onRemove, isReply = false, onReplyClick }) {
     const { liked, count, toggle } = useLike(comment.liked_by_me, comment.likes_count, `/comments/${comment.id}/like`);
